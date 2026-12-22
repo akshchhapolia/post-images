@@ -1,0 +1,7 @@
+A software startup that watches over power grids just raised $45M. RMB Capitalworks led the round.
+
+Savitar sells software to electricity and utility companies. It tracks old power infrastructure and flags equipment failures before they happen.
+
+The amount is big because the problem is expensive. A grid that breaks costs far more than the software that watches it.
+
+Pick a customer who cannot afford to ignore the problem.
